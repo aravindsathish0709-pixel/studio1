@@ -1,6 +1,5 @@
 "use client";
 
-import CountdownTimer from "@/components/countdown-timer";
 import { motion } from "framer-motion";
 import AnimatedHeading from "./animated-heading";
 
@@ -33,7 +32,6 @@ export default function HeroSection() {
             <br/>
             <span className="font-bold text-foreground">FEBRUARY 20, 2025</span>
           </motion.p>
-          <CountdownTimer />
       </div>
     </div>
   );

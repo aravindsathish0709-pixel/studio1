@@ -18,7 +18,7 @@ export default function Home() {
   // and prevent hydration errors. The user must add `theri_love_bgm.mp3` to the /public folder.
   useEffect(() => {
     if (typeof window !== "undefined") {
-      audioRef.current = new Audio("/theri_love_bgm.mp3");
+      audioRef.current = new Audio("/new.mp3");
       audioRef.current.loop = true;
     }
   }, []);

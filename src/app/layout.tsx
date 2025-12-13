@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
   title: 'Ever After',
-  description: 'A wedding invitation for Aarav and Priya',
+  description: 'A wedding invitation for KAVIN and PAVITHRA',
 };
 
 export default function RootLayout({

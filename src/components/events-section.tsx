@@ -1,17 +1,18 @@
 import { AnimatedSection } from "@/components/animated-section";
+import CountdownTimer from "@/components/countdown-timer";
 import EventCard from "@/components/event-card";
 
 export default function EventsSection() {
   const events = [
     {
       title: "The Muhurtham",
-      date: "December 25, 2024",
+      date: "February 20, 2025",
       time: "10:00 AM - 11:00 AM",
       location: "Grand Palace Hall, Chennai",
     },
     {
       title: "The Wedding Reception",
-      date: "December 25, 2024",
+      date: "February 20, 2025",
       time: "7:00 PM onwards",
       location: "Grand Palace Hall, Chennai",
     },
@@ -28,6 +29,10 @@ export default function EventsSection() {
           {events.map((event, index) => (
             <EventCard key={index} {...event} />
           ))}
+        </div>
+
+        <div className="mt-24">
+          <CountdownTimer />
         </div>
       </div>
     </AnimatedSection>

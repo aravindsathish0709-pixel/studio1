@@ -2,10 +2,11 @@
 
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
+import AnimatedHeading from "./animated-heading";
 
 const CountdownTimer = () => {
   // Set wedding date to a future date for demonstration
-  const weddingDate = new Date("December 25, 2024 10:00:00").getTime();
+  const weddingDate = new Date("February 20, 2025 10:00:00").getTime();
 
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
@@ -42,7 +43,7 @@ const CountdownTimer = () => {
     visible: {
       opacity: 1,
       transition: {
-        delay: 0.5,
+        delay: 0.2,
         staggerChildren: 0.2,
       },
     },
@@ -53,6 +54,10 @@ const CountdownTimer = () => {
     visible: {
       y: 0,
       opacity: 1,
+      transition: {
+        type: "spring",
+        stiffness: 100,
+      },
     },
   };
   
@@ -68,17 +73,29 @@ const CountdownTimer = () => {
   }
 
   return (
-    <motion.div
-      className="mt-8 md:mt-12 flex justify-center gap-2 sm:gap-4 md:gap-8"
-      variants={containerVariants}
-      initial="hidden"
-      animate="visible"
-    >
-      <TimeUnit value={timeLeft.days} label="Days" />
-      <TimeUnit value={timeLeft.hours} label="Hours" />
-      <TimeUnit value={timeLeft.minutes} label="Minutes" />
-      <TimeUnit value={timeLeft.seconds} label="Seconds" />
-    </motion.div>
+    <div className="w-full text-center">
+        <AnimatedHeading text="The Final Countdown" className="font-headline text-5xl md:text-6xl text-foreground mb-4" el="h2" />
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 1, delay: 0.5 }}
+          className="text-lg text-muted-foreground max-w-2xl mx-auto mb-12"
+        >
+          Join us as we count down to the big day!
+        </motion.p>
+      <motion.div
+        className="flex justify-center gap-2 sm:gap-4 md:gap-8"
+        variants={containerVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
+        <TimeUnit value={timeLeft.days} label="Days" />
+        <TimeUnit value={timeLeft.hours} label="Hours" />
+        <TimeUnit value={timeLeft.minutes} label="Minutes" />
+        <TimeUnit value={timeLeft.seconds} label="Seconds" />
+      </motion.div>
+    </div>
   );
 };
 
