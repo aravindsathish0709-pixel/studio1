@@ -29,7 +29,7 @@ export default function StorySection() {
                   data-ai-hint={groomImage.imageHint}
                 />
               </div>
-              <h3 className="font-headline text-4xl text-foreground">Aarav</h3>
+              <h3 className="font-headline text-4xl text-foreground">Kavin</h3>
             </div>
           )}
           <div className="text-4xl text-accent font-headline animate-pulse">
@@ -47,7 +47,7 @@ export default function StorySection() {
                   data-ai-hint={brideImage.imageHint}
                 />
               </div>
-              <h3 className="font-headline text-4xl text-foreground">Priya</h3>
+              <h3 className="font-headline text-4xl text-foreground">Pavithra</h3>
             </div>
           )}
         </div>
