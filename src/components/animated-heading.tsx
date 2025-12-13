@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 type AnimatedHeadingProps = {
-  text: string;
+  text: string | React.ReactNode;
   className?: string;
   el?: keyof JSX.IntrinsicElements;
   stagger?: number;
@@ -49,6 +49,21 @@ export default function AnimatedHeading({
     },
   };
 
+  const renderText = () => {
+    if (typeof text === 'string') {
+      return text.split("").map((char, index) => (
+        <motion.span
+          key={index}
+          variants={child}
+          style={{ display: "inline-block" }}
+        >
+          {char === ' ' ? '\u00A0' : char}
+        </motion.span>
+      ));
+    }
+    return text;
+  }
+
   return (
     <Wrapper className={className}>
       <motion.span
@@ -58,15 +73,7 @@ export default function AnimatedHeading({
         whileInView="visible"
         viewport={{ once: true, amount: 0.2 }}
       >
-        {text.split("").map((char, index) => (
-          <motion.span
-            key={index}
-            variants={child}
-            style={{ display: "inline-block" }}
-          >
-            {char}
-          </motion.span>
-        ))}
+        {renderText()}
       </motion.span>
     </Wrapper>
   );

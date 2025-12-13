@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import AnimatedHeading from "./animated-heading";
+import { Heart } from "lucide-react";
 
 export default function HeroSection() {
   return (
@@ -20,7 +21,17 @@ export default function HeroSection() {
             We're getting married
           </motion.p>
           
-          <AnimatedHeading text="Kavin & Pavithra" className="font-script text-7xl md:text-9xl font-black tracking-tight mt-4 text-primary" el="div" delay={0.4}/>
+          <div className="font-script text-7xl md:text-9xl font-black tracking-tight mt-4 text-primary flex items-center justify-center gap-4 md:gap-8">
+            <AnimatedHeading text="Kavin" el="div" delay={0.4}/>
+            <motion.div
+              initial={{ scale: 0, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{type: 'spring', stiffness: 200, damping: 10, delay: 1 }}
+            >
+              <Heart className="w-16 h-16 md:w-24 md:h-24" fill="currentColor"/>
+            </motion.div>
+            <AnimatedHeading text="Pavithra" el="div" delay={0.4}/>
+          </div>
           
           <motion.p
             initial={{ opacity: 0 }}
