@@ -30,22 +30,24 @@ export default function Home() {
           hasPlayed.current = true; 
         } catch (error) {
           console.error("Audio play failed:", error);
-        } finally {
-          // Clean up the event listeners once the audio has tried to play
-          window.removeEventListener("click", playAudio);
-          window.removeEventListener("touchstart", playAudio);
         }
       }
     };
     
     // Add event listeners for the first user interaction
-    window.addEventListener("click", playAudio);
-    window.addEventListener("touchstart", playAudio);
+    const initAudio = () => {
+      playAudio();
+      window.removeEventListener("click", initAudio);
+      window.removeEventListener("touchstart", initAudio);
+    }
+
+    window.addEventListener("click", initAudio);
+    window.addEventListener("touchstart", initAudio);
     
     return () => {
       // Cleanup on component unmount
-      window.removeEventListener("click", playAudio);
-      window.removeEventListener("touchstart", playAudio);
+      window.removeEventListener("click", initAudio);
+      window.removeEventListener("touchstart", initAudio);
     };
   }, []);
 
@@ -57,14 +59,22 @@ export default function Home() {
 
       <AnimatePresence>
         {isOverlayVisible && (
-          <HeroOverlay onOpen={handleOpenInvitation} />
+          <motion.div
+            key="hero-overlay"
+            initial={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 1.5, ease: "easeInOut" }}
+            className="fixed inset-0 z-50"
+          >
+            <HeroOverlay onOpen={handleOpenInvitation} />
+          </motion.div>
         )}
       </AnimatePresence>
 
       <motion.main
         className="flex flex-col items-center justify-center overflow-x-hidden"
         initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
+        animate={{ opacity: isOverlayVisible ? 0 : 1 }}
         transition={{ duration: 1.5 }}
       >
         <FloatingHearts />

@@ -8,20 +8,14 @@ import { Heart } from "lucide-react";
 
 type HeroOverlayProps = {
   onOpen: () => void;
-  isVisible: boolean;
 };
 
-export default function HeroOverlay({ onOpen, isVisible }: HeroOverlayProps) {
+export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
   const overlayImage = PlaceHolderImages.find(p => p.id === 'hero-overlay');
 
   return (
-    <motion.div
-      key="hero-overlay"
-      initial={{ opacity: 1 }}
-      animate={{ opacity: isVisible ? 1 : 0 }}
-      transition={{ duration: 1.5, ease: "easeInOut" }}
+    <div
       className="fixed inset-0 z-50 flex items-center justify-center bg-background"
-      style={{ pointerEvents: isVisible ? 'auto' : 'none' }}
     >
       {overlayImage && (
         <Image
@@ -59,12 +53,12 @@ export default function HeroOverlay({ onOpen, isVisible }: HeroOverlayProps) {
             onClick={onOpen}
             className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 text-lg font-bold shadow-lg transition-transform duration-300 hover:scale-105"
             size="lg"
-            aria-label="Open Invitation and play music"
+            aria-label="Open Invitation"
           >
             <Heart className="mr-2 h-6 w-6 animate-pulse" /> Open Invitation
           </Button>
         </motion.div>
       </div>
-    </motion.div>
+    </div>
   );
 }
