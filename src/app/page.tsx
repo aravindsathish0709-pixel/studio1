@@ -44,7 +44,6 @@ export default function Home() {
       <AnimatePresence>
         {!isOverlayVisible && (
           <main className="flex flex-col items-center justify-center overflow-x-hidden">
-            <FloatingHearts />
             <HeroSection />
             <StorySection />
             <EventsSection />
