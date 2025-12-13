@@ -71,12 +71,6 @@
       "description": "A silhouette of the couple against a sunset.",
       "imageUrl": "https://images.unsplash.com/photo-1494774157365-9e04c6720e47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3VwbGUlMjBzdW5zZXR8ZW58MHx8fHwxNzY1NTQ2NDYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "couple sunset"
-    },
-    {
-      "id": "map",
-      "description": "A stylized map showing the location of the wedding venue.",
-      "imageUrl": "https://images.unsplash.com/photo-1619468129361-605ebea04b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2NTUzNjE1NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "city map"
     }
   ]
 }
