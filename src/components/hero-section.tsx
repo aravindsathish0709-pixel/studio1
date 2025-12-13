@@ -30,7 +30,7 @@ export default function HeroSection() {
           >
             Join us as we begin our new life together on
             <br/>
-            <span className="font-bold text-foreground">FEBRUARY 20, 2025</span>
+            <span className="font-bold text-foreground">FEBRUARY 20, 2026</span>
           </motion.p>
       </div>
     </div>
