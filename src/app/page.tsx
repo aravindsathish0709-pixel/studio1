@@ -11,6 +11,7 @@ import Footer from "@/components/footer";
 import { AnimatePresence } from "framer-motion";
 import CountdownTimer from "@/components/countdown-timer";
 import { AnimatedSection } from "@/components/animated-section";
+// import FloatingHearts from "@/components/floating-hearts";
 
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
@@ -43,6 +44,7 @@ export default function Home() {
       <AnimatePresence>
         {!isOverlayVisible && (
           <main className="flex flex-col items-center justify-center overflow-x-hidden">
+            {/* <FloatingHearts /> */}
             <HeroSection />
             <StorySection />
             <EventsSection />
