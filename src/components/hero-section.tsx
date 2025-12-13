@@ -21,14 +21,12 @@ export default function HeroSection() {
             We're getting married
           </motion.p>
           
-          <div className="font-headline text-6xl md:text-9xl font-black tracking-tight mt-4 text-foreground">
-            <AnimatedHeading text="KAVIN & PAVITHRA" className="inline" delay={0.4}/>
-          </div>
-
+          <AnimatedHeading text="KAVIN & PAVITHRA" className="font-headline text-6xl md:text-9xl font-black tracking-tight mt-4 text-foreground" el="div" delay={0.4}/>
+          
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.6 }}
+            transition={{ duration: 1, delay: 1.8 }}
             className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground"
           >
             Join us as we begin our new life together on
