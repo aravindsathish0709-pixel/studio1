@@ -29,33 +29,32 @@ const CountdownTimer = ({ targetDate }) => {
     }, 1000);
 
     return () => clearInterval(timer);
-  }, []);
+  }, [targetDate]);
 
   // Helper to add leading zero (e.g., "9" becomes "09")
   const formatNumber = (num) => (num < 10 ? `0${num}` : num);
 
   const timeUnits = [
-    { label: 'DAYS', value: timeLeft.days },
-    { label: 'HRS', value: timeLeft.hours },
-    { label: 'MIN', value: timeLeft.minutes },
-    { label: 'SEC', value: timeLeft.seconds },
+    { label: 'Days', value: timeLeft.days },
+    { label: 'Hours', value: timeLeft.hours },
+    { label: 'Minutes', value: timeLeft.minutes },
+    { label: 'Seconds', value: timeLeft.seconds },
   ];
 
   return (
-    <div className="flex gap-3 justify-center items-center mt-8">
+    <div className="flex flex-wrap gap-4 md:gap-8 justify-center items-center mt-8">
       {timeUnits.map((item, index) => (
         <motion.div 
           key={index}
-          initial={{ scale: 0.9, opacity: 0 }}
+          initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          transition={{ delay: index * 0.1 }}
-          className="flex flex-col items-center justify-center bg-white/10 backdrop-blur-md border border-white/20 rounded-lg p-3 w-16 h-20 shadow-lg"
+          transition={{ delay: index * 0.15, type: 'spring', stiffness: 200, damping: 20 }}
+          className="flex flex-col items-center justify-center bg-background/50 border-2 border-primary/50 rounded-full p-4 w-28 h-28 shadow-lg backdrop-blur-sm"
         >
-          {/* Tabular-nums prevents the jittering when numbers change */}
-          <span className="text-xl font-bold text-yellow-200 tabular-nums font-serif">
+          <span className="font-headline text-4xl font-bold text-primary tabular-nums">
             {formatNumber(item.value || 0)}
           </span>
-          <span className="text-[10px] text-white/80 font-light tracking-widest mt-1">
+          <span className="text-xs text-primary/80 font-body tracking-wider mt-1 uppercase">
             {item.label}
           </span>
         </motion.div>
