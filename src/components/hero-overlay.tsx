@@ -36,15 +36,15 @@ export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2 }}
-          className="font-headline text-5xl md:text-8xl font-black drop-shadow-lg"
+          className="font-script text-6xl md:text-9xl text-primary drop-shadow-lg"
         >
-          KAVIN & PAVITHRA
+          Kavin & Pavithra
         </motion.h1>
         <motion.p 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.5 }}
-          className="mt-4 text-xl md:text-2xl drop-shadow-md"
+          className="mt-4 text-xl md:text-2xl drop-shadow-md font-headline italic"
         >
           are getting married
         </motion.p>

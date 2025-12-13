@@ -11,8 +11,8 @@ export default function StorySection() {
   return (
     <AnimatedSection className="w-full max-w-6xl mx-auto px-4">
       <div className="text-center mb-16">
-        <h2 className="font-headline text-5xl md:text-6xl text-foreground">Our Story</h2>
-        <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">From the day we met to the day we say 'I do', a journey of a thousand miles begins with a single step.</p>
+        <h2 className="font-script text-6xl md:text-7xl text-primary">Our Story</h2>
+        <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto font-headline italic">From the day we met to the day we say 'I do', a journey of a thousand miles begins with a single step.</p>
       </div>
 
       <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16 mb-24">
@@ -28,7 +28,7 @@ export default function StorySection() {
                 data-ai-hint={groomImage.imageHint}
               />
             </div>
-            <h3 className="font-headline text-3xl text-foreground">Aarav</h3>
+            <h3 className="font-headline text-4xl text-foreground">Aarav</h3>
           </div>
         )}
         <div className="text-4xl text-accent font-headline animate-pulse">
@@ -46,7 +46,7 @@ export default function StorySection() {
                 data-ai-hint={brideImage.imageHint}
               />
             </div>
-            <h3 className="font-headline text-3xl text-foreground">Priya</h3>
+            <h3 className="font-headline text-4xl text-foreground">Priya</h3>
           </div>
         )}
       </div>

@@ -20,7 +20,7 @@ export default function HeroSection() {
             We're getting married
           </motion.p>
           
-          <AnimatedHeading text="KAVIN & PAVITHRA" className="font-headline text-6xl md:text-9xl font-black tracking-tight mt-4 text-primary" el="div" delay={0.4}/>
+          <AnimatedHeading text="Kavin & Pavithra" className="font-script text-7xl md:text-9xl font-black tracking-tight mt-4 text-primary" el="div" delay={0.4}/>
           
           <motion.p
             initial={{ opacity: 0 }}
