@@ -15,11 +15,11 @@ import FloatingHearts from "@/components/floating-hearts";
 
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
-  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const audioRef = useRef<HTMLAudioElement>(null);
 
   const handleOpenInvitation = () => {
-    if (audioRef.current?.paused) {
-      audioRef.current?.play().catch(error => {
+    if (audioRef.current) {
+      audioRef.current.play().catch(error => {
         console.error("Audio play failed:", error);
       });
     }
@@ -30,7 +30,8 @@ export default function Home() {
 
   return (
     <>
-      <audio ref={audioRef} src="/new.mp3" loop />
+      {/* The audio element is now part of the page from the start. */}
+      <audio ref={audioRef} src="/new.mp3" loop preload="auto" />
 
       <HeroOverlay onOpen={handleOpenInvitation} isVisible={isOverlayVisible} />
 
