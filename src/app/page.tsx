@@ -31,6 +31,8 @@ export default function Home() {
       audioRef.current?.play().catch(error => console.error("Audio play failed:", error));
     }
   };
+  
+  const weddingDate = "2026-02-20T07:00:00";
 
   return (
     <>
@@ -44,8 +46,11 @@ export default function Home() {
             <HeroSection />
             <StorySection />
             <EventsSection />
-            <AnimatedSection>
-                <CountdownTimer />
+            <AnimatedSection className="w-full bg-background text-center">
+              <h2 className="font-headline text-5xl md:text-6xl text-foreground">
+                To go for our big day
+              </h2>
+              <CountdownTimer targetDate={weddingDate} />
             </AnimatedSection>
             <GallerySection />
             <LocationSection />
