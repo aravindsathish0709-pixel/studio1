@@ -1,5 +1,4 @@
 import { AnimatedSection } from "@/components/animated-section";
-import CountdownTimer from "@/components/countdown-timer";
 import EventCard from "@/components/event-card";
 
 export default function EventsSection() {
@@ -29,10 +28,6 @@ export default function EventsSection() {
           {events.map((event, index) => (
             <EventCard key={index} {...event} />
           ))}
-        </div>
-
-        <div className="mt-24">
-          <CountdownTimer />
         </div>
       </div>
     </AnimatedSection>

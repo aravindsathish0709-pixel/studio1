@@ -74,15 +74,7 @@ const CountdownTimer = () => {
 
   return (
     <div className="w-full text-center">
-        <AnimatedHeading text="The Final Countdown" className="font-headline text-5xl md:text-6xl text-foreground mb-4" el="h2" />
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1, delay: 0.5 }}
-          className="text-lg text-muted-foreground max-w-2xl mx-auto mb-12"
-        >
-          Join us as we count down to the big day!
-        </motion.p>
+        <AnimatedHeading text="To go for our big day" className="font-headline text-5xl md:text-6xl text-foreground mb-12" el="h2" />
       <motion.div
         className="flex justify-center gap-2 sm:gap-4 md:gap-8"
         variants={containerVariants}

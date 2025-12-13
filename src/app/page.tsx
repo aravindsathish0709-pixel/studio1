@@ -9,6 +9,8 @@ import GallerySection from "@/components/gallery-section";
 import LocationSection from "@/components/location-section";
 import Footer from "@/components/footer";
 import { AnimatePresence } from "framer-motion";
+import CountdownTimer from "@/components/countdown-timer";
+import { AnimatedSection } from "@/components/animated-section";
 
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
@@ -42,6 +44,9 @@ export default function Home() {
             <HeroSection />
             <StorySection />
             <EventsSection />
+            <AnimatedSection>
+                <CountdownTimer />
+            </AnimatedSection>
             <GallerySection />
             <LocationSection />
             <Footer />
