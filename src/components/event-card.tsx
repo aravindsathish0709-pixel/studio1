@@ -18,7 +18,7 @@ export default function EventCard({ title, date, time, location }: EventCardProp
       transition={{ type: "spring", stiffness: 300 }}
       className="h-full"
     >
-      <Card className="h-full bg-background/70 backdrop-blur-sm border-primary/20 hover:border-accent transition-colors duration-300 overflow-hidden shadow-lg">
+      <Card className="h-full bg-background/70 backdrop-blur-sm border-accent/20 hover:border-primary transition-colors duration-300 overflow-hidden shadow-lg">
         <CardHeader>
           <CardTitle className="font-headline text-3xl text-primary">{title}</CardTitle>
         </CardHeader>

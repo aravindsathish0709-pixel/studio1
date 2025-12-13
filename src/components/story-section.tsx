@@ -24,15 +24,15 @@ export default function StorySection() {
                 alt={groomImage.description}
                 width={256}
                 height={256}
-                className="rounded-full object-cover border-4 border-accent shadow-lg"
+                className="rounded-full object-cover border-4 border-primary shadow-lg"
                 data-ai-hint={groomImage.imageHint}
               />
             </div>
             <h3 className="font-headline text-3xl text-foreground">Aarav</h3>
           </div>
         )}
-        <div className="text-4xl text-primary font-headline animate-pulse">
-            <Heart className="w-12 h-12" fill="hsl(var(--primary))"/>
+        <div className="text-4xl text-accent font-headline animate-pulse">
+            <Heart className="w-12 h-12" fill="hsl(var(--accent))"/>
         </div>
         {brideImage && (
           <div className="flex flex-col items-center gap-4">
@@ -42,7 +42,7 @@ export default function StorySection() {
                 alt={brideImage.description}
                 width={256}
                 height={256}
-                className="rounded-full object-cover border-4 border-accent shadow-lg"
+                className="rounded-full object-cover border-4 border-primary shadow-lg"
                 data-ai-hint={brideImage.imageHint}
               />
             </div>

@@ -62,9 +62,9 @@ const CountdownTimer = () => {
   };
   
   const TimeUnit = ({ value, label }: { value: number, label: string }) => (
-    <motion.div variants={itemVariants} className="flex flex-col items-center p-2 sm:p-4 rounded-lg bg-background/50 backdrop-blur-sm border border-border w-20 h-20 sm:w-28 sm:h-28 justify-center shadow-lg">
-      <span className="font-headline text-3xl sm:text-5xl font-bold text-primary">{String(value).padStart(2, '0')}</span>
-      <span className="text-xs sm:text-sm uppercase tracking-wider text-muted-foreground">{label}</span>
+    <motion.div variants={itemVariants} className="flex flex-col items-center p-2 sm:p-4 rounded-lg bg-background/50 backdrop-blur-sm border border-border w-24 h-24 sm:w-32 sm:h-32 justify-center shadow-lg">
+      <span className="font-headline text-4xl sm:text-6xl font-bold text-primary">{String(value).padStart(2, '0')}</span>
+      <span className="text-sm sm:text-base uppercase tracking-wider text-muted-foreground">{label}</span>
     </motion.div>
   );
 

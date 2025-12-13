@@ -26,7 +26,7 @@ export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
           src={overlayImage.imageUrl}
           alt={overlayImage.description}
           fill
-          className="object-cover opacity-30"
+          className="object-cover opacity-20"
           priority
           data-ai-hint={overlayImage.imageHint}
         />
@@ -55,7 +55,7 @@ export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
         >
           <Button
             onClick={onOpen}
-            className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90 rounded-full px-8 py-6 text-lg font-bold shadow-lg transition-transform duration-300 hover:scale-105"
+            className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 text-lg font-bold shadow-lg transition-transform duration-300 hover:scale-105"
             size="lg"
             aria-label="Open Invitation and play music"
           >

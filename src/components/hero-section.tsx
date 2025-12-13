@@ -6,9 +6,9 @@ import AnimatedHeading from "./animated-heading";
 export default function HeroSection() {
   return (
     <div className="relative w-full min-h-screen flex flex-col items-center justify-center text-center px-4 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-primary/10 via-background to-background -z-10"></div>
-      <div className="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 rounded-full bg-accent/20 blur-3xl -z-10 animate-pulse-slow"></div>
-      <div className="absolute -bottom-1/4 -right-1/4 w-1/2 h-1/2 rounded-full bg-primary/20 blur-3xl -z-10 animate-pulse-slow delay-1000"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-background via-background to-background/80 -z-10"></div>
+      <div className="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 rounded-full bg-accent/10 blur-3xl -z-10 animate-pulse-slow"></div>
+      <div className="absolute -bottom-1/4 -right-1/4 w-1/2 h-1/2 rounded-full bg-primary/10 blur-3xl -z-10 animate-pulse-slow delay-1000"></div>
 
       <div className="relative z-10">
           <motion.p
@@ -20,7 +20,7 @@ export default function HeroSection() {
             We're getting married
           </motion.p>
           
-          <AnimatedHeading text="KAVIN & PAVITHRA" className="font-headline text-6xl md:text-9xl font-black tracking-tight mt-4 text-foreground" el="div" delay={0.4}/>
+          <AnimatedHeading text="KAVIN & PAVITHRA" className="font-headline text-6xl md:text-9xl font-black tracking-tight mt-4 text-primary" el="div" delay={0.4}/>
           
           <motion.p
             initial={{ opacity: 0 }}

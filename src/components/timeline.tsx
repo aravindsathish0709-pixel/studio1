@@ -27,7 +27,7 @@ export default function Timeline() {
 
   return (
     <div className="relative max-w-2xl mx-auto px-6 flex flex-col space-y-8">
-      <div className="absolute z-0 w-1 h-full bg-accent/30 shadow-md inset-0 left-1/2 -translate-x-1/2"></div>
+      <div className="absolute z-0 w-1 h-full bg-primary/20 shadow-md inset-0 left-1/2 -translate-x-1/2"></div>
       <motion.div
         variants={container}
         initial="hidden"
@@ -43,7 +43,7 @@ export default function Timeline() {
                 className={`w-1/2 ${isLeft ? 'pr-8' : 'pl-8 order-2'}`}
               >
                 <div className={`bg-card p-4 rounded-lg shadow-lg border border-border ${isLeft ? 'text-right' : 'text-left'}`}>
-                  <p className="text-accent font-bold">{event.year}</p>
+                  <p className="text-primary font-bold">{event.year}</p>
                   <h3 className="font-headline text-2xl mb-2 text-foreground">{event.title}</h3>
                   <p className="text-muted-foreground">{event.description}</p>
                 </div>
@@ -51,8 +51,8 @@ export default function Timeline() {
               
               <div className="w-1/2"></div>
 
-              <div className="absolute z-10 w-10 h-10 bg-primary rounded-full flex items-center justify-center left-1/2 -translate-x-1/2 border-4 border-background">
-                <Heart className="w-4 h-4 text-primary-foreground" />
+              <div className="absolute z-10 w-10 h-10 bg-accent rounded-full flex items-center justify-center left-1/2 -translate-x-1/2 border-4 border-background">
+                <Heart className="w-4 h-4 text-accent-foreground" />
               </div>
             </div>
           );

@@ -5,13 +5,13 @@ export default function EventsSection() {
   const events = [
     {
       title: "The Muhurtham",
-      date: "February 20, 2025",
+      date: "February 20, 2026",
       time: "10:00 AM - 11:00 AM",
       location: "Grand Palace Hall, Chennai",
     },
     {
       title: "The Wedding Reception",
-      date: "February 20, 2025",
+      date: "February 20, 2026",
       time: "7:00 PM onwards",
       location: "Grand Palace Hall, Chennai",
     },
