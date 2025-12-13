@@ -12,7 +12,7 @@ export default function StorySection() {
     <AnimatedSection className="w-full max-w-full mx-auto px-4 bg-muted">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="font-script text-6xl md:text-7xl text-primary">Our Story</h2>
+          <h2 className="font-script text-6xl md:text-7xl text-primary">Our Love</h2>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto font-headline italic">From the day we met to the day we say 'I do', a journey of a thousand miles begins with a single step.</p>
         </div>
 
