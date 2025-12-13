@@ -23,7 +23,7 @@ export default function LocationSection() {
         </div>
 
         <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90 rounded-full px-8 py-6 text-lg font-bold shadow-lg transition-transform duration-300 hover:scale-105">
-          <a href="https://maps.app.goo.gl/hv3ed68uMcA1W7Gu7" target="_blank" rel="noopener noreferrer">
+          <a href="https://maps.app.goo.gl/b8HksgxJegvsjiMn7" target="_blank" rel="noopener noreferrer">
             <MapPin className="mr-2 h-6 w-6" />
             Get Directions
           </a>
