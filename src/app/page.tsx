@@ -11,15 +11,13 @@ import Footer from "@/components/footer";
 import { AnimatePresence } from "framer-motion";
 import CountdownTimer from "@/components/countdown-timer";
 import { AnimatedSection } from "@/components/animated-section";
-import FloatingHearts from "@/components/floating-hearts";
 
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  // This useEffect is necessary to correctly initialize the audioRef on the client
-  // and prevent hydration errors. The user must add `theri_love_bgm.mp3` to the /public folder.
   useEffect(() => {
+    // Initialize audio on the client to avoid hydration errors
     if (typeof window !== "undefined") {
       audioRef.current = new Audio("/new.mp3");
       audioRef.current.loop = true;
@@ -28,6 +26,7 @@ export default function Home() {
 
   const handleOpenInvitation = () => {
     setOverlayVisible(false);
+    // Play audio on user interaction
     if (audioRef.current?.paused) {
       audioRef.current?.play().catch(error => console.error("Audio play failed:", error));
     }
