@@ -11,21 +11,21 @@ import Footer from "@/components/footer";
 import { AnimatePresence } from "framer-motion";
 import CountdownTimer from "@/components/countdown-timer";
 import { AnimatedSection } from "@/components/animated-section";
+import FloatingHearts from "@/components/floating-hearts";
 
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  useEffect(() => {
-    // Initialize audio on the client to avoid hydration errors
-    if (typeof window !== "undefined") {
+  const handleOpenInvitation = () => {
+    setOverlayVisible(false);
+    
+    // Create and play audio directly on user interaction
+    if (!audioRef.current) {
       audioRef.current = new Audio("/new.mp3");
       audioRef.current.loop = true;
     }
-  }, []);
-
-  const handleOpenInvitation = () => {
-    setOverlayVisible(false);
+    
     // Play audio on user interaction
     if (audioRef.current?.paused) {
       audioRef.current?.play().catch(error => console.error("Audio play failed:", error));
@@ -43,6 +43,7 @@ export default function Home() {
       <AnimatePresence>
         {!isOverlayVisible && (
           <main className="flex flex-col items-center justify-center overflow-x-hidden">
+            <FloatingHearts />
             <HeroSection />
             <StorySection />
             <EventsSection />
