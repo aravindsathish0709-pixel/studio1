@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -32,7 +33,7 @@ export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2 }}
-          className="font-script text-6xl md:text-9xl text-primary drop-shadow-lg"
+          className="font-script text-5xl sm:text-6xl md:text-9xl text-primary drop-shadow-lg"
         >
           Kavin & Pavithra
         </motion.h1>
@@ -40,7 +41,7 @@ export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.5 }}
-          className="mt-4 text-xl md:text-2xl drop-shadow-md font-headline italic"
+          className="mt-4 text-lg sm:text-xl md:text-2xl drop-shadow-md font-headline italic"
         >
           are getting married
         </motion.p>

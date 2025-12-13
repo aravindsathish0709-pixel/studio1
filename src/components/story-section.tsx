@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { AnimatedSection } from "@/components/animated-section";
@@ -12,7 +13,7 @@ export default function StorySection() {
     <AnimatedSection className="w-full max-w-full mx-auto px-4 bg-muted">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="font-script text-6xl md:text-7xl text-primary">Our Love</h2>
+          <h2 className="font-script text-5xl md:text-7xl text-primary">Our Love</h2>
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto font-headline italic">Two Souls, One Path, Endless Sunsets Waiting For US.</p>
         </div>
 
@@ -29,7 +30,7 @@ export default function StorySection() {
                   data-ai-hint={groomImage.imageHint}
                 />
               </div>
-              <h3 className="font-headline text-4xl text-foreground">Kavin</h3>
+              <h3 className="font-headline text-3xl md:text-4xl text-foreground">Kavin</h3>
             </div>
           )}
           <div className="text-4xl text-accent font-headline animate-pulse">
@@ -47,7 +48,7 @@ export default function StorySection() {
                   data-ai-hint={brideImage.imageHint}
                 />
               </div>
-              <h3 className="font-headline text-4xl text-foreground">Pavithra</h3>
+              <h3 className="font-headline text-3xl md:text-4xl text-foreground">Pavithra</h3>
             </div>
           )}
         </div>

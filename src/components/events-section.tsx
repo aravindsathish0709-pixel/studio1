@@ -1,3 +1,4 @@
+
 import { AnimatedSection } from "@/components/animated-section";
 import EventCard from "@/components/event-card";
 
@@ -21,8 +22,8 @@ export default function EventsSection() {
     <AnimatedSection className="w-full bg-primary/10">
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-5xl md:text-6xl text-foreground">Wedding Events</h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">Two souls, one heart. We invite you to be a part of our two special ceremonies.</p>
+          <h2 className="font-headline text-4xl md:text-6xl text-foreground">Wedding Events</h2>
+          <p className="mt-4 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">Two souls, one heart. We invite you to be a part of our two special ceremonies.</p>
         </div>
         <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {events.map((event, index) => (

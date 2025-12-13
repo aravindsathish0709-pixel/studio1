@@ -7,8 +7,8 @@ export default function LocationSection() {
   return (
     <AnimatedSection className="w-full bg-primary/10">
       <div className="max-w-6xl mx-auto px-4 text-center">
-        <h2 className="font-headline text-5xl md:text-6xl text-foreground">Venue & Directions</h2>
-        <p className="mt-4 text-xl text-muted-foreground">Sathyavathy Muthusamy Marriage Hall, Tiruchengode</p>
+        <h2 className="font-headline text-4xl md:text-6xl text-foreground">Venue & Directions</h2>
+        <p className="mt-4 text-lg md:text-xl text-muted-foreground">Sathyavathy Muthusamy Marriage Hall, Tiruchengode</p>
         
         <div className="mt-8 rounded-lg overflow-hidden shadow-2xl border-4 border-card w-full max-w-4xl mx-auto">
           <iframe

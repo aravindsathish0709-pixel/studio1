@@ -1,6 +1,7 @@
+
 "use client";
 
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import HeroOverlay from "@/components/hero-overlay";
 import HeroSection from "@/components/hero-section";
 import StorySection from "@/components/story-section";
@@ -16,15 +17,32 @@ import FloatingHearts from "@/components/floating-hearts";
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const [hasInteracted, setHasInteracted] = useState(false);
 
-  const handleOpenInvitation = async () => {
-    if (audioRef.current && audioRef.current.paused) {
-      try {
-        await audioRef.current.play();
-      } catch (error) {
-        console.error("Audio playback failed:", error);
+  useEffect(() => {
+    const playAudioOnInteraction = () => {
+      if (audioRef.current && audioRef.current.paused) {
+        audioRef.current.play().catch(error => {
+          console.error("Audio playback failed:", error);
+        });
       }
+      setHasInteracted(true);
+      window.removeEventListener('click', playAudioOnInteraction);
+      window.removeEventListener('touchstart', playAudioOnInteraction);
+    };
+
+    if (!hasInteracted) {
+      window.addEventListener('click', playAudioOnInteraction);
+      window.addEventListener('touchstart', playAudioOnInteraction);
     }
+    
+    return () => {
+      window.removeEventListener('click', playAudioOnInteraction);
+      window.removeEventListener('touchstart', playAudioOnInteraction);
+    };
+  }, [hasInteracted]);
+
+  const handleOpenInvitation = () => {
     setOverlayVisible(false);
   };
 
@@ -59,7 +77,7 @@ export default function Home() {
         <StorySection />
         <EventsSection />
         <AnimatedSection className="w-full bg-background text-center">
-          <h2 className="font-headline text-5xl md:text-6xl text-foreground">
+          <h2 className="font-headline text-4xl md:text-6xl text-foreground">
             To go for our big day
           </h2>
           <CountdownTimer targetDate={weddingDate} />

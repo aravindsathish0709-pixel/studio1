@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -18,19 +19,19 @@ export default function HeroSection() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.2 }}
-            className="font-body text-lg md:text-xl text-accent-foreground/80 tracking-widest uppercase"
+            className="font-body text-base md:text-xl text-accent-foreground/80 tracking-widest uppercase"
           >
             We're getting married
           </motion.p>
           
-          <div className="font-script text-7xl md:text-9xl font-black tracking-tight mt-4 text-primary flex items-center justify-center gap-4 md:gap-8">
+          <div className="font-script text-6xl md:text-9xl font-black tracking-tight mt-4 text-primary flex items-center justify-center gap-2 md:gap-8">
             <AnimatedHeading text="Kavin" el="div" delay={0.4}/>
             <motion.div
               initial={{ scale: 0, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{type: 'spring', stiffness: 200, damping: 10, delay: 1 }}
             >
-              <Heart className="w-16 h-16 md:w-24 md:h-24" fill="currentColor"/>
+              <Heart className="w-12 h-12 md:w-24 md:h-24" fill="currentColor"/>
             </motion.div>
             <AnimatedHeading text="Pavithra" el="div" delay={0.4}/>
           </div>
@@ -39,7 +40,7 @@ export default function HeroSection() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 1.8 }}
-            className="mt-6 text-lg md:text-xl max-w-2xl mx-auto text-muted-foreground"
+            className="mt-6 text-base md:text-xl max-w-2xl mx-auto text-muted-foreground"
           >
             Join us as we begin our new life together on
             <br/>
