@@ -1,84 +1,65 @@
 "use client";
 
-import * as THREE from 'three'
-import { useRef, useState, useMemo } from 'react'
-import { Canvas, useFrame } from '@react-three/fiber'
-import { Points, PointMaterial } from '@react-three/drei'
+import { motion } from "framer-motion";
+import { Heart } from "lucide-react";
+import { useMemo } from "react";
 
-export default function FloatingHearts() {
-  return (
-    <div className="fixed inset-0 z-0 pointer-events-none">
-      <Canvas camera={{ position: [0, 0, 1] }}>
-        <Stars />
-      </Canvas>
-    </div>
-  )
-}
+const FloatingHearts = () => {
+  const hearts = useMemo(() => {
+    return Array.from({ length: 15 }).map((_, i) => {
+      const size = Math.random() * 20 + 10;
+      const delay = Math.random() * 10;
+      const duration = Math.random() * 5 + 5;
+      const xStart = Math.random() * 100;
+      const xEnd = Math.random() * 100;
 
-function Stars(props) {
-  const ref = useRef<THREE.Points>(null!)
-  const [sphere] = useState(() => {
-    // Create a sphere of points
-    const points = []
-    const radius = 1.5
-    const numPoints = 5000
-    for (let i = 0; i < numPoints; i++) {
-      const u = Math.random()
-      const v = Math.random()
-      const theta = 2 * Math.PI * u
-      const phi = Math.acos(2 * v - 1)
-      const x = radius * Math.sin(phi) * Math.cos(theta)
-      const y = radius * Math.sin(phi) * Math.sin(theta)
-      const z = radius * Math.cos(phi)
-      points.push(x, y, z)
-    }
-    return new Float32Array(points)
-  })
-
-  useFrame((state, delta) => {
-    if (ref.current) {
-      ref.current.rotation.x -= delta / 25
-      ref.current.rotation.y -= delta / 20
-    }
-  })
-
-  const heartTexture = useMemo(() => {
-    const canvas = document.createElement('canvas')
-    const context = canvas.getContext('2d')!
-    canvas.width = 64
-    canvas.height = 64
-    
-    context.fillStyle = 'white'
-    context.shadowColor = 'rgba(255,215,0, 0.7)';
-    context.shadowBlur = 10;
-    
-    context.beginPath();
-    const x = 32, y = 24;
-    context.moveTo(x, y + 15);
-    context.bezierCurveTo(x + 10, y, x + 30, y, x + 30, y + 15);
-    context.bezierCurveTo(x + 30, y + 30, x, y + 25, x, y + 40);
-    context.bezierCurveTo(x, y + 25, x - 30, y + 30, x - 30, y + 15);
-    context.bezierCurveTo(x - 30, y, x - 10, y, x, y + 15);
-    context.closePath();
-    context.fill();
-
-    return new THREE.CanvasTexture(canvas);
+      return {
+        id: i,
+        size,
+        delay,
+        duration,
+        xStart,
+        xEnd,
+      };
+    });
   }, []);
 
-
   return (
-    <group rotation={[0, 0, Math.PI / 1.25]}>
-      <Points ref={ref} positions={sphere} stride={3} frustumCulled={false} {...props}>
-        <PointMaterial
-          transparent
-          color="hsl(var(--primary))"
-          size={0.03}
-          sizeAttenuation={true}
-          depthWrite={false}
-          map={heartTexture}
-          opacity={0.8}
-        />
-      </Points>
-    </group>
-  )
-}
+    <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+      {hearts.map((heart) => (
+        <motion.div
+          key={heart.id}
+          initial={{
+            x: `${heart.xStart}%`,
+            y: "110vh",
+            opacity: 1,
+          }}
+          animate={{
+            x: `${heart.xEnd}%`,
+            y: "-20vh",
+            opacity: [0.8, 1, 1, 0],
+          }}
+          transition={{
+            delay: heart.delay,
+            duration: heart.duration,
+            repeat: Infinity,
+            repeatType: "loop",
+            ease: "linear",
+          }}
+          style={{
+            position: "absolute",
+            width: heart.size,
+            height: heart.size,
+          }}
+        >
+          <Heart
+            className="w-full h-full text-primary"
+            fill="hsl(var(--primary) / 0.5)"
+          />
+        </motion.div>
+      ))}
+    </div>
+  );
+};
+
+export default FloatingHearts;
