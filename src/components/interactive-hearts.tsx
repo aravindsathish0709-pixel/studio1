@@ -8,29 +8,39 @@ const InteractiveHearts = () => {
   const [hearts, setHearts] = useState([]);
 
   useEffect(() => {
-    const handleMouseMove = (e) => {
-      const { clientX, clientY } = e;
+    const createHeart = (x, y) => {
       const newHeart = {
         id: Date.now() + Math.random(),
-        x: clientX,
-        y: clientY,
+        x,
+        y,
         size: Math.random() * 20 + 10,
         rotation: Math.random() * 360 - 180,
       };
 
-      // Add new heart
       setHearts((currentHearts) => [...currentHearts, newHeart]);
 
-      // Clean up old hearts after animation
       setTimeout(() => {
         setHearts((currentHearts) => currentHearts.filter(h => h.id !== newHeart.id));
       }, 1000);
     };
 
+    const handleMouseMove = (e) => {
+      createHeart(e.clientX, e.clientY);
+    };
+
+    const handleTouchMove = (e) => {
+      // Create a heart for each touch point that moves
+      for (let i = 0; i < e.touches.length; i++) {
+        createHeart(e.touches[i].clientX, e.touches[i].clientY);
+      }
+    };
+
     window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('touchmove', handleTouchMove);
 
     return () => {
       window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('touchmove', handleTouchMove);
     };
   }, []);
 
