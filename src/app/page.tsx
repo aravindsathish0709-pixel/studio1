@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef } from "react";
 import HeroOverlay from "@/components/hero-overlay";
 import HeroSection from "@/components/hero-section";
 import StorySection from "@/components/story-section";
@@ -19,16 +19,11 @@ export default function Home() {
 
   const handleOpenInvitation = () => {
     setOverlayVisible(false);
-    
-    // Create and play audio directly on user interaction
-    if (!audioRef.current) {
-      audioRef.current = new Audio("/new.mp3");
-      audioRef.current.loop = true;
-    }
-    
-    // Play audio on user interaction
+    // The audio element is now in the JSX, get a reference and play it.
     if (audioRef.current?.paused) {
-      audioRef.current?.play().catch(error => console.error("Audio play failed:", error));
+      audioRef.current?.play().catch(error => {
+        console.error("Audio play failed. Please ensure the user has interacted with the page.", error);
+      });
     }
   };
   
@@ -36,6 +31,9 @@ export default function Home() {
 
   return (
     <>
+      {/* Add the audio element directly to the page */}
+      <audio ref={audioRef} src="/new.mp3" loop />
+
       <AnimatePresence>
         {isOverlayVisible && <HeroOverlay onOpen={handleOpenInvitation} />}
       </AnimatePresence>
