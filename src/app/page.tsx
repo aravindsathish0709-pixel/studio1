@@ -16,40 +16,38 @@ import FloatingHearts from "@/components/floating-hearts";
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
   const audioRef = useRef<HTMLAudioElement>(null);
-  const hasPlayed = useRef(false);
+  
+  // This effect will run only once to set up the audio playback on the first user interaction.
+  useEffect(() => {
+    const playAudioOnFirstInteraction = async () => {
+      // If there's an audio element and it hasn't started playing yet
+      if (audioRef.current && audioRef.current.paused) {
+        try {
+          await audioRef.current.play();
+        } catch (error) {
+          console.error("Audio play failed on user interaction:", error);
+        }
+      }
+      // Remove the event listeners after the first interaction so it doesn't try to play again.
+      window.removeEventListener("click", playAudioOnFirstInteraction);
+      window.removeEventListener("touchstart", playAudioOnFirstInteraction);
+    };
+
+    // Add listeners for the first click or touch anywhere on the page
+    window.addEventListener("click", playAudioOnFirstInteraction);
+    window.addEventListener("touchstart", playAudioOnFirstInteraction);
+    
+    // Cleanup function to remove listeners if the component unmounts
+    return () => {
+      window.removeEventListener("click", playAudioOnFirstInteraction);
+      window.removeEventListener("touchstart", playAudioOnFirstInteraction);
+    };
+  }, []); // The empty dependency array ensures this effect runs only once.
+
 
   const handleOpenInvitation = () => {
     setOverlayVisible(false);
   };
-  
-  useEffect(() => {
-    const playAudio = async () => {
-      if (audioRef.current && audioRef.current.paused && !hasPlayed.current) {
-        try {
-          await audioRef.current.play();
-          hasPlayed.current = true; 
-        } catch (error) {
-          console.error("Audio play failed:", error);
-        }
-      }
-    };
-    
-    // Add event listeners for the first user interaction
-    const initAudio = () => {
-      playAudio();
-      window.removeEventListener("click", initAudio);
-      window.removeEventListener("touchstart", initAudio);
-    }
-
-    window.addEventListener("click", initAudio);
-    window.addEventListener("touchstart", initAudio);
-    
-    return () => {
-      // Cleanup on component unmount
-      window.removeEventListener("click", initAudio);
-      window.removeEventListener("touchstart", initAudio);
-    };
-  }, []);
 
   const weddingDate = "2026-02-20T07:00:00";
 
