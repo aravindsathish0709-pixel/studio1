@@ -38,7 +38,7 @@ export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
           transition={{ duration: 1, delay: 0.2 }}
           className="font-headline text-5xl md:text-8xl font-black drop-shadow-lg"
         >
-          Aarav & Priya
+          KAVIN & PAVITHRA
         </motion.h1>
         <motion.p 
           initial={{ opacity: 0, y: 20 }}

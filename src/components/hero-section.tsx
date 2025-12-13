@@ -1,5 +1,8 @@
+"use client";
+
 import CountdownTimer from "@/components/countdown-timer";
 import { motion } from "framer-motion";
+import AnimatedHeading from "./animated-heading";
 
 export default function HeroSection() {
   return (
@@ -9,7 +12,7 @@ export default function HeroSection() {
       <div className="absolute -bottom-1/4 -right-1/4 w-1/2 h-1/2 rounded-full bg-primary/20 blur-3xl -z-10 animate-pulse-slow delay-1000"></div>
 
       <div className="relative z-10">
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.2 }}
@@ -17,15 +20,12 @@ export default function HeroSection() {
           >
             We're getting married
           </motion.p>
-          <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.4 }}
-            className="font-headline text-6xl md:text-9xl font-black tracking-tight mt-4 text-foreground"
-          >
-            Aarav <span className="text-primary">&</span> Priya
-          </motion.h1>
-          <motion.p 
+          
+          <div className="font-headline text-6xl md:text-9xl font-black tracking-tight mt-4 text-foreground">
+            <AnimatedHeading text="KAVIN & PAVITHRA" className="inline" delay={0.4}/>
+          </div>
+
+          <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.6 }}
@@ -33,7 +33,7 @@ export default function HeroSection() {
           >
             Join us as we begin our new life together on
             <br/>
-            <span className="font-bold text-foreground">December 25, 2024</span>
+            <span className="font-bold text-foreground">FEBRUARY 20, 2025</span>
           </motion.p>
           <CountdownTimer />
       </div>
