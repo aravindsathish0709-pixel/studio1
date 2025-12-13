@@ -7,13 +7,13 @@ export default function EventsSection() {
       title: "The Muhurtham",
       date: "February 20, 2026",
       time: "10:00 AM - 11:00 AM",
-      location: "Grand Palace Hall, Chennai",
+      location: "Sathiyavathy Muthusamy Mahal, Namakkal",
     },
     {
       title: "The Wedding Reception",
-      date: "February 20, 2026",
+      date: "February 21, 2026",
       time: "7:00 PM onwards",
-      location: "Grand Palace Hall, Chennai",
+      location: "Sathiyavathy Muthusamy Mahal, Namakkal",
     },
   ];
 

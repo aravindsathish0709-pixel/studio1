@@ -22,7 +22,7 @@ export default function HeroOverlay({ onOpen }: HeroOverlayProps) {
           src={overlayImage.imageUrl}
           alt={overlayImage.description}
           fill
-          className="object-cover opacity-20"
+          className="object-contain opacity-20"
           priority
           data-ai-hint={overlayImage.imageHint}
         />

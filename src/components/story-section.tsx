@@ -13,7 +13,7 @@ export default function StorySection() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="font-script text-6xl md:text-7xl text-primary">Our Love</h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto font-headline italic">From the day we met to the day we say 'I do', a journey of a thousand miles begins with a single step.</p>
+          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto font-headline italic">Two Souls, One Path, Endless Sunsets Waiting For US.</p>
         </div>
 
         <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16 mb-24">
