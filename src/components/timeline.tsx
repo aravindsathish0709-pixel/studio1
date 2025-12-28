@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Heart } from "lucide-react";
 
 const timelineEvents = [
-  { year: "2021", title: "First Meet", description: "Our paths crossed for the first time, and  we didn't know, it was the beginning of forever." },
+  { year: "13-09-2025", title: "First Meet", description: "Our paths crossed for the first time, and  we didn't know, it was the beginning of forever." },
   { year: "13-09-2025", title: "The Proposal", description: "Under a sky full of stars, a question was asked, and a 'Yes' changed our lives forever." },
   { year: "23-11-2025", title: "Engagement", description: "With rings and promises, we made it official. Our families celebrated our union and the journey ahead." },
 ];

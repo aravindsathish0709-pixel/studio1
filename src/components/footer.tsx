@@ -15,7 +15,7 @@ export default function Footer() {
           Join us on our big day.
         </p>
         <p className="mt-2">
-          With love and blessings
+          With love and blessings!
         </p>
       </div>
     </footer>
