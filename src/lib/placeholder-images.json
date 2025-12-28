@@ -19,60 +19,6 @@
       "imageHint": "bride portrait"
     },
     {
-      "id": "gallery-1",
-      "description": "Couple holding hands.",
-      "imageUrl": "https://images.unsplash.com/photo-1644529282071-eb85ffebdb6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3VwbGUlMjBoYW5kc3xlbnwwfHx8fDE3NjU1MTMyNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "couple hands"
-    },
-    {
-      "id": "gallery-2",
-      "description": "Couple smiling at each other.",
-      "imageUrl": "https://images.unsplash.com/photo-1663579167845-c73285e3805b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb3VwbGUlMjBzbWlsaW5nfGVufDB8fHx8MTc2NTU3NjAyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "couple smiling"
-    },
-    {
-      "id": "gallery-3",
-      "description": "A beautiful photo of the wedding rings.",
-      "imageUrl": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWRkaW5nJTIwcmluZ3N8ZW58MHx8fHwxNzY1NTYxNDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "wedding rings"
-    },
-    {
-      "id": "gallery-4",
-      "description": "Couple walking on a beach.",
-      "imageUrl": "https://images.unsplash.com/photo-1623137285582-8a3608b5ff09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3VwbGUlMjBiZWFjaHxlbnwwfHx8fDE3NjU1NDI2NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "couple beach"
-    },
-    {
-      "id": "gallery-5",
-      "description": "Close up of the bride's bouquet.",
-      "imageUrl": "https://images.unsplash.com/photo-1626322751456-777779e0c4ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3ZWRkaW5nJTIwYm91cXVldHxlbnwwfHx8fDE3NjU1MjY5Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "wedding bouquet"
-    },
-    {
-      "id": "gallery-6",
-      "description": "The couple sharing a laugh.",
-      "imageUrl": "https://images.unsplash.com/photo-1500771967326-9b2f6200d1c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3VwbGUlMjBsYXVnaGluZ3xlbnwwfHx8fDE3NjU1OTAwNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "couple laughing"
-    },
-    {
-      "id": "gallery-7",
-      "description": "A scenic view from a pre-wedding shoot.",
-      "imageUrl": "https://images.unsplash.com/photo-1595110045276-389240076a80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2VuaWMlMjB2aWV3fGVufDB8fHx8MTc2NTU4Njg4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "scenic view"
-    },
-    {
-      "id": "gallery-8",
-      "description": "The couple dancing.",
-      "imageUrl": "https://images.unsplash.com/photo-1620414713230-564d61a36936?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3VwbGUlMjBkYW5jaW5nfGVufDB8fHx8MTc2NTU2MzY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "couple dancing"
-    },
-    {
-      "id": "gallery-9",
-      "description": "A silhouette of the couple against a sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1494774157365-9e04c6720e47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3VwbGUlMjBzdW5zZXR8ZW58MHx8fHwxNzY1NTQ2NDYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "couple sunset"
-    },
-    {
       "id": "gallery-10",
       "description": "A romantic close-up shot of the couple.",
       "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901425/forehead_blk0qr.jpg",
