@@ -77,6 +77,12 @@
       "description": "A romantic close-up shot of the couple.",
       "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901425/forehead_blk0qr.jpg",
       "imageHint": "couple forehead"
+    },
+    {
+      "id": "gallery-11",
+      "description": "Couple walking together.",
+      "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901476/walk_p1hki2.jpg",
+      "imageHint": "couple walking"
     }
   ]
 }
