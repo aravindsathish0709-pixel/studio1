@@ -1,3 +1,4 @@
+
 import { Heart } from "lucide-react";
 
 export default function Footer() {
@@ -9,7 +10,7 @@ export default function Footer() {
             <Heart className="w-8 h-8 text-primary" fill="hsl(var(--primary))" />
             <div className="w-16 h-px bg-accent/50"></div>
         </div>
-        <p className="font-headline text-4xl md:text-5xl text-foreground">Ever After</p>
+        <p className="font-headline text-4xl text-foreground">Ever After</p>
         <p className="mt-4 text-lg">
           Join us on our big day.
         </p>

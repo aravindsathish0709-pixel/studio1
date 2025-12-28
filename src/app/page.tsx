@@ -77,7 +77,7 @@ export default function Home() {
         <StorySection />
         <EventsSection />
         <AnimatedSection className="w-full bg-background text-center">
-          <h2 className="font-headline text-4xl md:text-6xl text-foreground">
+          <h2 className="font-headline text-3xl md:text-6xl text-foreground">
             To go for our big day
           </h2>
           <CountdownTimer targetDate={weddingDate} />

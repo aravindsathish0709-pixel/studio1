@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -20,9 +21,9 @@ export default function EventCard({ title, date, time, location }: EventCardProp
     >
       <Card className="h-full bg-background/70 backdrop-blur-sm border-accent/20 hover:border-primary transition-colors duration-300 overflow-hidden shadow-lg">
         <CardHeader>
-          <CardTitle className="font-headline text-3xl text-primary">{title}</CardTitle>
+          <CardTitle className="font-headline text-2xl md:text-3xl text-primary">{title}</CardTitle>
         </CardHeader>
-        <CardContent className="space-y-4 text-lg text-foreground/80">
+        <CardContent className="space-y-4 text-base md:text-lg text-foreground/80">
           <div className="flex items-center gap-4">
             <Calendar className="w-6 h-6 text-accent flex-shrink-0" />
             <span>{date}</span>

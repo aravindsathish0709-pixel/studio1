@@ -24,7 +24,7 @@ export default function HeroSection() {
             We're getting married
           </motion.p>
           
-          <div className="font-script text-6xl md:text-9xl font-black tracking-tight mt-4 text-primary flex items-center justify-center gap-2 md:gap-8">
+          <div className="font-script text-5xl md:text-9xl font-black tracking-tight mt-4 text-primary flex items-center justify-center gap-2 md:gap-8">
             <AnimatedHeading text="Kavin" el="div" delay={0.4}/>
             <motion.div
               initial={{ scale: 0, opacity: 0 }}
