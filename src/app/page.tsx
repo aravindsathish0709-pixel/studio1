@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef } from "react";
 import HeroOverlay from "@/components/hero-overlay";
 import HeroSection from "@/components/hero-section";
 import StorySection from "@/components/story-section";
@@ -17,33 +17,14 @@ import FloatingHearts from "@/components/floating-hearts";
 export default function Home() {
   const [isOverlayVisible, setOverlayVisible] = useState(true);
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  const [hasInteracted, setHasInteracted] = useState(false);
-
-  useEffect(() => {
-    const playAudioOnInteraction = () => {
-      if (audioRef.current && audioRef.current.paused) {
-        audioRef.current.play().catch(error => {
-          console.error("Audio playback failed:", error);
-        });
-      }
-      setHasInteracted(true);
-      window.removeEventListener('click', playAudioOnInteraction);
-      window.removeEventListener('touchstart', playAudioOnInteraction);
-    };
-
-    if (!hasInteracted) {
-      window.addEventListener('click', playAudioOnInteraction);
-      window.addEventListener('touchstart', playAudioOnInteraction);
-    }
-    
-    return () => {
-      window.removeEventListener('click', playAudioOnInteraction);
-      window.removeEventListener('touchstart', playAudioOnInteraction);
-    };
-  }, [hasInteracted]);
 
   const handleOpenInvitation = () => {
     setOverlayVisible(false);
+    if (audioRef.current && audioRef.current.paused) {
+      audioRef.current.play().catch(error => {
+        console.error("Audio playback failed:", error);
+      });
+    }
   };
 
   const weddingDate = "2026-02-20T07:00:00";
