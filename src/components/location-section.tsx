@@ -12,7 +12,7 @@ export default function LocationSection() {
         
         <div className="mt-8 rounded-lg overflow-hidden shadow-2xl border-4 border-card w-full max-w-4xl mx-auto">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914.9594239262397!2d78.14802507481012!3d11.116399989053777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babcd2f2d0dc821%3A0xd8a09558ce82ce4c!2sSathyavathy%20Muthusamy%20Marriage%20Hall!5e0!3m2!1sen!2sin!4v1765608652384!5m2!1sen!2sin"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914.9594239262397!2d78.14802507481012!3d11.116399989053777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babcd2f2d0dc821%3A0xd8a09558ce82ce4c!2sSathyavathy%20Muthusamy%20Marriage%20Hall!5e0!3m2!1sen!2sin!4v1716608652384!5m2!1sen!2sin"
             width="1200"
             height="600"
             className="w-full border-0"

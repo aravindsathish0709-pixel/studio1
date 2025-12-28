@@ -14,7 +14,7 @@ export default function GalleryLightbox() {
 
   return (
     <>
-      <div className="columns-2 sm:columns-3 lg:columns-4 gap-4 space-y-4 p-4">
+      <div className="columns-2 sm:columns-2 lg:columns-4 gap-4 space-y-4 p-4">
         {galleryImages.map((image) => (
           <motion.div
             key={image.id}
