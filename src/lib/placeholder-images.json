@@ -107,6 +107,12 @@
       "description": "A beautiful shot of the couple.",
       "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901806/0E5A0306_xxecbr.jpg",
       "imageHint": "couple photo"
+    },
+    {
+      "id": "gallery-16",
+      "description": "A beautiful shot of the couple.",
+      "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901845/0E5A0362_y9kkez.jpg",
+      "imageHint": "couple photo"
     }
   ]
 }
