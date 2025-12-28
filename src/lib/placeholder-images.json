@@ -71,6 +71,12 @@
       "description": "A silhouette of the couple against a sunset.",
       "imageUrl": "https://images.unsplash.com/photo-1494774157365-9e04c6720e47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3VwbGUlMjBzdW5zZXR8ZW58MHx8fHwxNzY1NTQ2NDYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "couple sunset"
+    },
+    {
+      "id": "gallery-10",
+      "description": "A romantic close-up shot of the couple.",
+      "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901425/forehead_blk0qr.jpg",
+      "imageHint": "couple forehead"
     }
   ]
 }
