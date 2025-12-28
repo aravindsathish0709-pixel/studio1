@@ -13,7 +13,7 @@ const InteractiveHearts = () => {
         id: Date.now() + Math.random(),
         x,
         y,
-        size: Math.random() * 20 + 10,
+        size: Math.random() * 30 + 20, // Increased size
         rotation: Math.random() * 360 - 180,
       };
 
@@ -21,7 +21,7 @@ const InteractiveHearts = () => {
 
       setTimeout(() => {
         setHearts((currentHearts) => currentHearts.filter(h => h.id !== newHeart.id));
-      }, 1000);
+      }, 2000); // Increased duration
     };
 
     const handleMouseMove = (e) => {
@@ -66,7 +66,7 @@ const InteractiveHearts = () => {
               scale: 1.2
             }}
             transition={{ 
-              duration: 1, 
+              duration: 2, // Increased duration
               ease: 'easeOut' 
             }}
             style={{ 
