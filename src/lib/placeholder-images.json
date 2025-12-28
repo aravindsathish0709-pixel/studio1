@@ -83,6 +83,12 @@
       "description": "Couple walking together.",
       "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901476/walk_p1hki2.jpg",
       "imageHint": "couple walking"
+    },
+    {
+      "id": "gallery-12",
+      "description": "A beautiful shot of the couple.",
+      "imageUrl": "https://res.cloudinary.com/dxf6upb5v/image/upload/v1766901578/0E5A0171_xiwb0w.jpg",
+      "imageHint": "couple photo"
     }
   ]
 }
