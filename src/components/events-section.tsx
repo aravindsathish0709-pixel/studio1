@@ -7,13 +7,13 @@ export default function EventsSection() {
     {
       title: "The Muhurtham",
       date: "February 20, 2026",
-      time: "10:00 AM - 11:00 AM",
-      location: "Sathiyavathy Muthusamy Mahal, Namakkal",
+      time: "4:00 AM - 5:00 AM",
+      location: "Murugan Temple, Mohanur",
     },
     {
       title: "The Wedding Reception",
-      date: "February 21, 2026",
-      time: "7:00 PM onwards",
+      date: "February 20, 2026",
+      time: "12:30 PM onwards",
       location: "Sathiyavathy Muthusamy Mahal, Namakkal",
     },
   ];
